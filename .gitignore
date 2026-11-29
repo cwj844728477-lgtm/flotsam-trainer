@@ -1,0 +1,15 @@
+/build/
+/dist/
+/obj/
+/ros/
+/BepInEx/
+/Flotsam_Data/
+__pycache__/
+*.dll
+*.exe
+*.zip
+*.nupkg
+*.log
+*.cfg
+*.sav
+.env*
